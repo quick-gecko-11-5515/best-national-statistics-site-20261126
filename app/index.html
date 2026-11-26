@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statistik Indonesia — Portal Data Nasional</title>
+  <meta name="description" content="Portal data statistik nasional Indonesia: demografi, makroekonomi, pendidikan, kesehatan, dan perbandingan antarprovinsi bersumber dari BPS.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Langsung ke konten utama</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#/" aria-label="Beranda Statistik Indonesia">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <rect x="1" y="1" width="32" height="32" rx="7" fill="#12212E"/>
+          <rect x="7" y="19" width="4.5" height="8" rx="1.2" fill="#D9A043"/>
+          <rect x="14.75" y="13" width="4.5" height="14" rx="1.2" fill="#2A8C82"/>
+          <rect x="22.5" y="7" width="4.5" height="20" rx="1.2" fill="#C94136"/>
+          <path d="M6.5 16.5 L16.8 10.2 L27.5 6" fill="none" stroke="#F7F5F0" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>Statistik Indonesia</strong>
+          <small>Data Nasional Terverifikasi</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="#/" data-route="/">Beranda</a>
+        <a href="#/penduduk" data-route="/penduduk">Penduduk</a>
+        <a href="#/ekonomi" data-route="/ekonomi">Ekonomi</a>
+        <a href="#/pendidikan" data-route="/pendidikan">Pendidikan</a>
+        <a href="#/kesehatan" data-route="/kesehatan">Kesehatan</a>
+        <a href="#/provinsi" data-route="/provinsi">Provinsi</a>
+        <a href="#/metodologi" data-route="/metodologi">Metodologi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container main-content" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Statistik Indonesia</strong> — Indikator sosial-ekonomi nasional disusun secara independen dari rilis resmi Badan Pusat Statistik (BPS), 2020–2024.
+      </div>
+      <div class="footer-links">
+        <a href="#/provinsi">Data Provinsi</a>
+        <a href="#/metodologi">Metodologi &amp; Sumber</a>
+        <span>Berjalan luring sepenuhnya</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
